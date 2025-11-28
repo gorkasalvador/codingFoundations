@@ -1,0 +1,87 @@
+.central-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 1050px;   
+    margin: 0px -8px 0px -8px;    
+}
+
+.central-section > .left-column > .main-paragraph{
+    color: white;
+    font-family: "Work Sans", sans-serif;
+    font-size: 4.6em;
+    font-weight: 250;
+    letter-spacing: -2px;
+    line-height: 82px;
+    margin: 120px -150px 0 135px;
+}
+
+#bold{
+    font-weight: 500;
+}
+
+.central-section > .left-column > .second-paragraph{
+    color: #ACACA2;
+    font-family: "Work Sans", sans-serif;
+    font-size: 3.7em;
+    letter-spacing: -4px;
+    line-height: 90px;
+    margin: 45px -80px 0 135px;       
+    
+   
+}
+
+.central-section > .left-column > .btn-wrapper {
+    margin: 75px 0px 0px 135px;      
+}
+
+#green-btn{
+    background-color: #4BCE79;
+    height: 145px;   
+    width: 560px; 
+    font-family: "Work Sans", sans-serif;
+    font-size: 4.1em;
+    font-weight: 500;     
+    letter-spacing: -3px;
+    border-radius: 5px;
+    border: 3px solid #4BCE79;    
+}
+
+#lm-btn{
+    background-color: black;
+    color: white;
+    height: 143px;
+    width: 430px;    
+    font-family: "Work Sans", sans-serif;
+    font-size: 4.1em;  
+    font-weight: 600;
+    letter-spacing: -3px;  
+    border-radius: 5px;  
+    margin-left: 25px;
+    border: 1px solid black;  
+}
+
+.central-section > .right-column{
+    margin-top: 70px;
+    margin-left: 220px;
+       
+}
+
+.central-section > .right-column h2{
+    color: white;
+    font-family: "Work Sans", sans-serif;
+    font-size: 2.3em;
+    font-weight: 500;
+    margin-left: 27px;
+    margin-bottom: 10px;
+}
+
+#blue{
+    color: #78DAF6;
+}
+
+.central-section > .right-column img{
+    width: 1068px;
+    height: 870px; 
+    box-shadow: -34px 19px 69px 0px rgba(0, 0, 0, 0.3); 
+    
+}

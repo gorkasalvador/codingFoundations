@@ -1,0 +1,12 @@
+body{
+    background-color: #191A1D;
+    width: 100%;
+    margin: 0px -15px 0px -8px;
+    background: 
+        radial-gradient(circle at 27% -30%, #40444E 1%,#191A1D 70%, #191A1D 100% );  
+    
+}
+.spacer180{
+    height: 180px;
+    width: 100%;
+}
